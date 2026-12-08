@@ -1,0 +1,11 @@
+{
+  "name": "sendio",
+  "version": "1.0.0",
+  "description": "send.io: sign in with send.io, then send email, check domain setup and debug delivery from Gemini CLI.",
+  "mcpServers": {
+    "sendio": {
+      "type": "http",
+      "url": "https://api.send.io/mcp"
+    }
+  }
+}
